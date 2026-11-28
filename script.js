@@ -10,9 +10,6 @@ formulario.addEventListener("submit", function(event) {
     const resultado = document.getElementById("resultado");
     const erro = document.getElementById("erro");
 
-    resultado.textContent = "";
-    erro.textContent = "";
-
     //---------------Verifica campos vazios---------------//
     if (document.getElementById("peso").value === "" ||
         document.getElementById("altura").value === "") {
