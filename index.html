@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -12,15 +11,21 @@
 
     <div class="calculadora">
 
-        <h2>Calculadora de IMC</h2>
+        <h1>Calculadora de IMC</h1>
 
-        <label for="peso">Peso (kg):</label>
-        <input type="number" id="peso" step="0.1" required>
+        <form id="formulario" novalidate>
 
-        <label for="altura">Altura (m):</label>
-        <input type="number" id="altura" step="0.01" required>
+            <label for="peso">Peso (kg):</label>
+            <input type="number" id="peso" step="any" placeholder="Ex: 70">
 
-        <button id="calcular">Calcular IMC</button>
+            <label for="altura">Altura (m ou cm):</label>
+            <input type="number" id="altura" step="any" placeholder="Ex: 1.75 ou 175">
+
+            <p id="erro"></p>
+
+            <button type="submit" id="calcular">Calcular IMC</button>
+
+        </form>
 
         <p id="resultado"></p>
 

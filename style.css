@@ -47,13 +47,6 @@ button:hover {
     background-color: #1d4ed8;
 }
 
-#resultado {
-    font-size: 18px;
-    font-weight: bold;
-    color: #2563eb;
-    margin-top: 15px;
-}
-
 .calculadora {
     background-color: white;
     padding: 30px;
@@ -61,6 +54,22 @@ button:hover {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    width: 320px;
+    gap: 10px;
+}
+
+.calculadora form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    h1 {
+        text-align: center;
+    }
+}
+
+#resultado {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2563eb;
+    margin-top: 15px;
 }
