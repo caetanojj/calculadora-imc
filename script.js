@@ -62,7 +62,7 @@ formulario.addEventListener("submit", function(event) {
 
     //---------------Verifica valores fora de uma faixa razoável---------------//
 
-    if (altura < 0.5 || altura > 2.5 || peso < 10 || peso > 200) {
+    if (altura < 0.5 || altura > 250 || peso < 10 || peso > 200) {
 
         erro.textContent = "Confira os valores informados!";
 
