@@ -23,20 +23,18 @@ formulario.addEventListener("submit", function(event) {
 
     event.preventDefault();
 
-    //---------------Converte vírgula em ponto---------------//
+    //---------------Recebe e converte os valores---------------//
 
-    const pesoTexto = pesoInput.value.trim().replace(",", ".");
-    let alturaTexto = alturaInput.value.trim().replace(",", ".");
+    const peso = Number(pesoInput.value.trim().replace(",", "."));
 
-    const peso = Number(pesoTexto);
-    let altura = Number(alturaTexto);
+    let altura = Number(alturaInput.value.trim().replace(",", "."));
 
     resultado.textContent = "";
     erro.textContent = "";
 
     //---------------Verifica campos vazios---------------//
 
-    if (pesoTexto === "" || alturaTexto === "") {
+    if (pesoInput.value.trim() === "" || alturaInput.value.trim() === "") {
 
         erro.textContent = "Preencha todos os campos!";
 
